@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Not Found — MiniBooking{% endblock %}
+{% block content %}
+<h2>Not Found</h2>
+<p>The item you requested does not exist.</p>
+<p><a href="{{ url_for('listings') }}">Back to Listings</a></p>
+{% endblock %}

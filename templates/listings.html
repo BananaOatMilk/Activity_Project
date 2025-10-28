@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Listings — MiniBooking{% endblock %}
+{% block content %}
+<h2>Available Listings</h2>
+<ul>
+{% for item in listings %}
+  <li><a href="{{ url_for('listing_detail', listing_id=item.id) }}">{{ item.title }}</a> — {{ item.location }} — ${{ item.price }}/night</li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Login — MiniBooking{% endblock %}
+{% block content %}
+<h2>Mock Login</h2>
+<form method="post">
+  <label for="username">Username</label>
+  <input id="username" name="username" type="text" required>
+  <button type="submit">Continue</button>
+</form>
+<p><small>No password needed for this prototype.</small></p>
+{% endblock %}
